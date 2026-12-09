@@ -1,5 +1,8 @@
 pandas
 numpy
+calcbench-api-client
+python-dotenv
+os
 matplotlib
 scikit-learn
 xgboost
