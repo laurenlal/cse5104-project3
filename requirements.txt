@@ -1,4 +1,7 @@
 pandas
-duckdb
-sklearn
 numpy
+matplotlib
+scikit-learn
+xgboost
+shap
+jupyter
