@@ -1,7 +1,13 @@
 pandas
 numpy
+calcbench-api-client
+python-dotenv
+os
 matplotlib
 scikit-learn
 xgboost
 shap
 jupyter
+matplotlib
+seaborn
+ipynb
