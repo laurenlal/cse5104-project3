@@ -2,11 +2,11 @@ This is our read me.
 
 Repository Structure: 
 
-notebooks/
-preprocessing.ipynb: data cleaning, feature engineering, and dataset preparation
-baseline_investigation.ipynb: implementation and evaluation of baseline models
-novel_techniques.ipynb: XGBoost implementation, SHAP analysis, and feature importance comparisons
-error_inspection_and_evaluation.ipynb: final model evaluation and error/failure analysis
+notebooks/:
+- preprocessing.ipynb: data cleaning, feature engineering, and dataset preparation
+- baseline_investigation.ipynb: implementation and evaluation of baseline models
+- novel_techniques.ipynb: XGBoost implementation, SHAP analysis, and feature importance comparisons
+- error_inspection_and_evaluation.ipynb: final model evaluation and error/failure analysis
 
 data/: raw and processed datasets
 
